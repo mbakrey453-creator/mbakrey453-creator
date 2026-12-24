@@ -18,9 +18,9 @@ Currently working through the **Google Cybersecurity Professional Certificate** 
 
 | Points | Rooms completed | Global rank | Current streak | Longest streak | Badges |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 310 | 5 | Top 55% | 0 | 1 | 0 |
+| 398 | 5 | Top 50% | 1 | 1 | 0 |
 
-_Last synced: 2026-12-23 11:13 UTC_
+_Last synced: 2026-12-24 11:12 UTC_
 <!-- THM:END -->
 
 ## Links
